@@ -10,7 +10,7 @@ on:
       rdp_password:
         description: 'Password login RDP Windows'
         required: true
-        default: 'P@ssw0rdRDP123!'
+        default: 'Richo!'
 
 jobs:
   rdp:
